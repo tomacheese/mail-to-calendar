@@ -7,7 +7,7 @@
     "url": "https://github.com/tomacheese/mail-to-calendar/issues"
   },
   "devDependencies": {
-    "@book000/eslint-config": "1.17.16",
+    "@book000/eslint-config": "1.17.18",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.11",
     "azure-functions-core-tools": "4.17.0",
