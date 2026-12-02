@@ -14,8 +14,8 @@
     "azurite": "3.38.0",
     "eslint": "10.16.0",
     "jest": "30.5.2",
+    "npm-run-all2": "9.1.0",
     "prettier": "3.10.1",
-    "run-z": "2.1.0",
     "ts-jest": "29.4.14",
     "tsx": "4.23.15",
     "typescript": "6.0.3"
@@ -46,10 +46,10 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "dev": "tsx watch --env-file=.env ./src/main.ts",
-    "fix": "run-z fix:prettier fix:eslint",
+    "fix": "run-s fix:prettier fix:eslint",
     "fix:eslint": "eslint src/ -c eslint.config.mjs --fix",
     "fix:prettier": "prettier --write src/",
-    "lint": "run-z lint:prettier,lint:eslint,lint:tsc",
+    "lint": "run-p lint:prettier lint:eslint lint:tsc",
     "lint:eslint": "eslint src/ -c eslint.config.mjs",
     "lint:prettier": "prettier --check src/",
     "lint:tsc": "tsc --noEmit",
